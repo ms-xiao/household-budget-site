@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<meta name="description" content="A household budget site: plan the month, track every transaction, and watch savings goals grow. Works offline, on desktop and on a phone.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">Hearth &amp; Ledger <small>The Alvarez household budget</small></div>
+    <nav aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/budget">Budget</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/insights">Insights</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view"></main>
+<footer>
+  Hearth &amp; Ledger is a demo household's own figures — two paychecks, eleven categories, four savings goals — kept on this device only. Nothing leaves the browser. <button id="reset-demo" type="button">Reset demo data</button>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
